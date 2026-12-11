@@ -1,0 +1,25 @@
+# Exported from Render on 2026-12-11T10:55:05Z
+version: "1"
+projects:
+- name: My project
+  environments:
+  - name: jobhubenv
+    services:
+    - type: web
+      name: jobhub
+      runtime: node
+      repo: https://github.com/sisindri8/jobhub
+      plan: free
+      envVars:
+      - key: NEXT_PUBLIC_SUPABASE_ANON_KEY
+        sync: false
+      - key: NEXT_PUBLIC_SUPABASE_URL
+        sync: false
+      - key: NEXT_PUBLIC_SITE_URL
+        sync: false
+      - key: PORT
+        sync: false
+      region: oregon
+      buildCommand: npm install && npm run build
+      startCommand: npm run start
+      autoDeployTrigger: commit
