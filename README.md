@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # JobHub — job discovery platform (Next.js 14 + Supabase)
 
 Free-tier friendly: Supabase (free) + Vercel/Render (free). No service-role key is used anywhere; all admin writes go through your logged-in session and are enforced by Postgres Row Level Security.
@@ -49,3 +50,6 @@ Admin: auth + roles (admin/editor), dashboard with stats, charts and activity, C
 - Admin preview is a simplified view. Scheduled publishing goes live within ~60 s of the set time (page cache).
 - Rate limiting relies on Supabase Auth limits for login; public report/subscribe forms have a honeypot and DB length checks but no IP throttle.
 - Page views are counted once per browser session per job; not bot-filtered. Do not click your own ads.
+=======
+# jobhub
+>>>>>>> e99fb5be44763d6e920ec39310874278f96dc27a
